@@ -213,7 +213,7 @@
    "desc": "From the fundamentals of RAG (Retrieval-Augmented Generation) to the latest in multimodal and agent-based RAG!\n\nThis hands-on course is designed to be easy to understand, even for those without a technical background.\n\nFrom paper reviews to practical coding, it’s structured so that even beginners can follow along with ease.",
    "thumb": "https://cdn.inflearn.com/public/files/courses/338377/cover/01k1mx7aapgsf6pc41rzcfqq4p",
    "star": 4.8,
-   "reviews": 43,
+   "reviews": 44,
    "students": 490,
    "runtimeMin": 111,
    "level": "Beginner",
@@ -242,8 +242,8 @@
    "title": "Completed in 90 Minutes: From LLM Agent Basics to Real-World Practice – Learn AI Agents Through Hands-On Exercises",
    "desc": "The era when AI simply answered questions is over.  \nNow is the age of LLM Agents that make decisions and take action on their own.  \nThis beginner-friendly course lets you learn the core principles and structure of agents by implementing them firsthand in just 90 minutes of hands-on practice.  \nWith complex theory kept to a minimum and a code-focused approach, you’ll directly experience how AI makes decisions and uses tools.  \nGo beyond prompt engineering and take your first step toward AI automation with us.",
    "thumb": "https://cdn.inflearn.com/public/files/courses/339421/cover/01k8x5qh9zb70d4441s479hqt3",
-   "star": 4.6,
-   "reviews": 17,
+   "star": 4.7,
+   "reviews": 18,
    "students": 157,
    "runtimeMin": 86,
    "level": "Basic",
@@ -332,7 +332,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345216/cover/01m611787ps7y9p9rbezxc2m3m",
    "star": 0,
    "reviews": 0,
-   "students": 38,
+   "students": 39,
    "runtimeMin": 1150,
    "level": "Beginner",
    "abilities": [
@@ -364,7 +364,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345699/cover/01m80em8dcc978cs92hds0c1mx",
    "star": 0,
    "reviews": 0,
-   "students": 27,
+   "students": 28,
    "runtimeMin": 546,
    "level": "Basic",
    "abilities": [
@@ -439,12 +439,12 @@
  ],
  "instructor": {
   "rating": 4.5,
-  "reviews": 413,
-  "students": 5988,
+  "reviews": 415,
+  "students": 5990,
   "courseCount": 15
  },
  "youtube": {
-  "subs": 15900,
+  "subs": 1,
   "views": {
    "58YFu8s2I8w": 326517,
    "IyHsxrCK_Zk": 317295,
@@ -457,6 +457,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "506a62c04da28eb633e0529e9b760e7d58ca4ef5",
- "updatedAt": "2026-11-28T03:58:15.199Z"
+ "hash": "8b393452753c365a57ad2479fd56d12e283b025c",
+ "updatedAt": "2026-11-28T13:11:09.773Z"
 }
