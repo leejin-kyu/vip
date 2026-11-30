@@ -81,7 +81,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331446/cover/90f3205d-1a4e-487b-ace0-350b844a12f6/banner1.png",
    "star": 4.7,
    "reviews": 22,
-   "students": 430,
+   "students": 431,
    "runtimeMin": 125,
    "level": "Beginner",
    "abilities": [],
@@ -185,7 +185,7 @@
    "desc": "“Take the first step toward creating your own customized LLM with lightweight LoRA-based fine-tuning!”\n\nThis course is an introductory hands-on course designed so that even those who are new to LLMs can follow along easily.  \nWith complex theory kept to a minimum, it guides you step by step through the entire process: loading a model → applying data → training → comparing results.\n\nIn a short amount of time, you’ll directly experience the workflow of modern lightweight fine-tuning techniques such as LoRA and QLoRA,  \nand gain an intuitive understanding of “how LLM fine-tuning actually works.”\n\nEven without extensive resources, experience the sense of accomplishment that comes from creating an LLM specialized for your own domain!",
    "thumb": "https://cdn.inflearn.com/public/files/courses/338231/cover/01k1nv9m1ebza77ydcptb9yv6f",
    "star": 4.5,
-   "reviews": 74,
+   "reviews": 75,
    "students": 509,
    "runtimeMin": 70,
    "level": "Beginner",
@@ -439,8 +439,8 @@
  ],
  "instructor": {
   "rating": 4.5,
-  "reviews": 415,
-  "students": 5994,
+  "reviews": 417,
+  "students": 5995,
   "courseCount": 15
  },
  "youtube": {
@@ -457,6 +457,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "fc5e091924d33ec344dbccc01a63b1c1dde1b876",
- "updatedAt": "2026-11-29T19:23:09.857Z"
+ "hash": "8faa2c81bc79ec8b54ab74eb381a49817abcc9e6",
+ "updatedAt": "2026-11-30T11:47:29.149Z"
 }
