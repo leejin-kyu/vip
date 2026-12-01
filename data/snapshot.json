@@ -158,7 +158,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/335515/cover/76d5c67d-e94e-43d4-a3fd-edc0d80f5979/335515.png",
    "star": 4.1,
    "reviews": 34,
-   "students": 196,
+   "students": 195,
    "runtimeMin": 290,
    "level": "Basic",
    "abilities": [
@@ -186,7 +186,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/338231/cover/01k1nv9m1ebza77ydcptb9yv6f",
    "star": 4.5,
    "reviews": 75,
-   "students": 509,
+   "students": 488,
    "runtimeMin": 70,
    "level": "Beginner",
    "abilities": [
@@ -214,7 +214,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/338377/cover/01k1mx7aapgsf6pc41rzcfqq4p",
    "star": 4.8,
    "reviews": 44,
-   "students": 490,
+   "students": 489,
    "runtimeMin": 111,
    "level": "Beginner",
    "abilities": [
@@ -274,7 +274,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/340427/cover/ai/1/aec8de86-14ed-4850-8712-f5270916ba0f.png",
    "star": 4.5,
    "reviews": 48,
-   "students": 252,
+   "students": 251,
    "runtimeMin": 91,
    "level": "Beginner",
    "abilities": [
@@ -303,7 +303,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/343518/cover/01m2s8hkz67w4e67yhz19psrrk",
    "star": 4.7,
    "reviews": 25,
-   "students": 177,
+   "students": 179,
    "runtimeMin": 285,
    "level": "Beginner",
    "abilities": [
@@ -364,7 +364,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345699/cover/01m80em8dcc978cs92hds0c1mx",
    "star": 0,
    "reviews": 0,
-   "students": 30,
+   "students": 33,
    "runtimeMin": 546,
    "level": "Basic",
    "abilities": [
@@ -398,7 +398,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345725/cover/01m837txhxrdnj6yk2qt0v07y9",
    "star": 0,
    "reviews": 0,
-   "students": 16,
+   "students": 18,
    "runtimeMin": 102,
    "level": "Basic",
    "abilities": [
@@ -440,7 +440,7 @@
  "instructor": {
   "rating": 4.5,
   "reviews": 417,
-  "students": 5995,
+  "students": 5978,
   "courseCount": 15
  },
  "youtube": {
@@ -457,6 +457,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "8faa2c81bc79ec8b54ab74eb381a49817abcc9e6",
- "updatedAt": "2026-11-30T11:47:29.149Z"
+ "hash": "490847261164462d9df9e5fabc37a602d523b79d",
+ "updatedAt": "2026-12-01T02:27:25.017Z"
 }
