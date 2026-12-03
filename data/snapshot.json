@@ -81,7 +81,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331446/cover/90f3205d-1a4e-487b-ace0-350b844a12f6/banner1.png",
    "star": 4.7,
    "reviews": 22,
-   "students": 431,
+   "students": 432,
    "runtimeMin": 125,
    "level": "Beginner",
    "abilities": [],
@@ -103,7 +103,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331584/cover/1aa0d8ee-cf68-4752-96b3-0638c1a88cfa/230630_ChatGPTwithPython인프런.png",
    "star": 4.5,
    "reviews": 62,
-   "students": 1451,
+   "students": 1452,
    "runtimeMin": 141,
    "level": "Beginner",
    "abilities": [
@@ -131,7 +131,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331791/cover/84473c0d-8c32-4e11-9ae3-191e546b193f/331791.png",
    "star": 4.6,
    "reviews": 41,
-   "students": 1172,
+   "students": 1175,
    "runtimeMin": 137,
    "level": "Beginner",
    "abilities": [
@@ -185,7 +185,7 @@
    "desc": "“Take the first step toward creating your own customized LLM with lightweight LoRA-based fine-tuning!”\n\nThis course is an introductory hands-on course designed so that even those who are new to LLMs can follow along easily.  \nWith complex theory kept to a minimum, it guides you step by step through the entire process: loading a model → applying data → training → comparing results.\n\nIn a short amount of time, you’ll directly experience the workflow of modern lightweight fine-tuning techniques such as LoRA and QLoRA,  \nand gain an intuitive understanding of “how LLM fine-tuning actually works.”\n\nEven without extensive resources, experience the sense of accomplishment that comes from creating an LLM specialized for your own domain!",
    "thumb": "https://cdn.inflearn.com/public/files/courses/338231/cover/01k1nv9m1ebza77ydcptb9yv6f",
    "star": 4.5,
-   "reviews": 75,
+   "reviews": 76,
    "students": 488,
    "runtimeMin": 70,
    "level": "Beginner",
@@ -213,8 +213,8 @@
    "desc": "From the fundamentals of RAG (Retrieval-Augmented Generation) to the latest in multimodal and agent-based RAG!\n\nThis hands-on course is designed to be easy to understand, even for those without a technical background.\n\nFrom paper reviews to practical coding, it’s structured so that even beginners can follow along with ease.",
    "thumb": "https://cdn.inflearn.com/public/files/courses/338377/cover/01k1mx7aapgsf6pc41rzcfqq4p",
    "star": 4.8,
-   "reviews": 45,
-   "students": 490,
+   "reviews": 46,
+   "students": 491,
    "runtimeMin": 111,
    "level": "Beginner",
    "abilities": [
@@ -244,7 +244,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/339421/cover/01k8x5qh9zb70d4441s479hqt3",
    "star": 4.7,
    "reviews": 19,
-   "students": 158,
+   "students": 159,
    "runtimeMin": 86,
    "level": "Basic",
    "abilities": [
@@ -274,7 +274,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/340427/cover/ai/1/aec8de86-14ed-4850-8712-f5270916ba0f.png",
    "star": 4.5,
    "reviews": 49,
-   "students": 252,
+   "students": 253,
    "runtimeMin": 91,
    "level": "Beginner",
    "abilities": [
@@ -302,7 +302,7 @@
    "desc": "Claude Work Automation That Gets You Off Work Earlier!\n\nDon’t just ask Claude questions—put it to work on real tasks.\nLearn how to automate repetitive daily tasks such as Excel spreadsheets, documents, meeting minutes, reports, and PPTs, so you can leave work earlier. No coding knowledge is required; this is a practical, project-based course that’s easy to follow and can be applied directly to your own work.",
    "thumb": "https://cdn.inflearn.com/public/files/courses/343518/cover/01m2s8hkz67w4e67yhz19psrrk",
    "star": 4.7,
-   "reviews": 25,
+   "reviews": 27,
    "students": 179,
    "runtimeMin": 285,
    "level": "Beginner",
@@ -364,7 +364,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345699/cover/01m80em8dcc978cs92hds0c1mx",
    "star": 0,
    "reviews": 0,
-   "students": 37,
+   "students": 38,
    "runtimeMin": 546,
    "level": "Basic",
    "abilities": [
@@ -439,12 +439,12 @@
  ],
  "instructor": {
   "rating": 4.5,
-  "reviews": 422,
-  "students": 5993,
+  "reviews": 426,
+  "students": 6002,
   "courseCount": 15
  },
  "youtube": {
-  "subs": 5,
+  "subs": 6,
   "views": {
    "58YFu8s2I8w": 326517,
    "IyHsxrCK_Zk": 317295,
@@ -457,6 +457,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "ed8aea89f2f436b5673a8b57a81aefe348a7085f",
- "updatedAt": "2026-12-02T17:32:59.354Z"
+ "hash": "6e2d8efda65f9f33b4c53b5ec477f673593d6d70",
+ "updatedAt": "2026-12-03T19:36:35.410Z"
 }
