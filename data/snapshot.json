@@ -364,7 +364,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345699/cover/01m80em8dcc978cs92hds0c1mx",
    "star": 0,
    "reviews": 0,
-   "students": 39,
+   "students": 40,
    "runtimeMin": 546,
    "level": "Intermediate",
    "abilities": [
@@ -381,13 +381,9 @@
    "isNew": true,
    "publishedAt": "2026-11-21T10:30:00.000Z",
    "regular": 99000,
-   "pay": 29700,
+   "pay": 99000,
    "isFree": false,
-   "discount": {
-    "rate": 70,
-    "title": "얼리버드 할인",
-    "endUTC": "2026-12-04T14:59:59.001Z"
-   }
+   "discount": null
   },
   "345725": {
    "id": 345725,
@@ -439,11 +435,11 @@
  "instructor": {
   "rating": 4.5,
   "reviews": 427,
-  "students": 6009,
+  "students": 6010,
   "courseCount": 15
  },
  "youtube": {
-  "subs": 6,
+  "subs": 7,
   "views": {
    "58YFu8s2I8w": 326517,
    "IyHsxrCK_Zk": 317295,
@@ -456,6 +452,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "9af480c0661648eea14d3c1371ff3f1986d3b102",
- "updatedAt": "2026-12-04T10:19:06.018Z"
+ "hash": "c33f3be69ce7a57970462a745179afb7da74e808",
+ "updatedAt": "2026-12-04T19:46:13.560Z"
 }
