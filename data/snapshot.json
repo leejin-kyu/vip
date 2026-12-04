@@ -131,7 +131,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331791/cover/84473c0d-8c32-4e11-9ae3-191e546b193f/331791.png",
    "star": 4.6,
    "reviews": 41,
-   "students": 1175,
+   "students": 1176,
    "runtimeMin": 137,
    "level": "Beginner",
    "abilities": [
@@ -186,7 +186,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/338231/cover/01k1nv9m1ebza77ydcptb9yv6f",
    "star": 4.5,
    "reviews": 76,
-   "students": 488,
+   "students": 489,
    "runtimeMin": 70,
    "level": "Beginner",
    "abilities": [
@@ -214,7 +214,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/338377/cover/01k1mx7aapgsf6pc41rzcfqq4p",
    "star": 4.8,
    "reviews": 46,
-   "students": 491,
+   "students": 493,
    "runtimeMin": 111,
    "level": "Beginner",
    "abilities": [
@@ -244,7 +244,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/339421/cover/01k8x5qh9zb70d4441s479hqt3",
    "star": 4.7,
    "reviews": 19,
-   "students": 159,
+   "students": 160,
    "runtimeMin": 86,
    "level": "Basic",
    "abilities": [
@@ -273,8 +273,8 @@
    "desc": "You use ChatGPT, but…\n\nHave you ever found it difficult to explain why it gives the answers it does?\n\n“I know terms like RAG, agents, and fine-tuning, but I can’t explain them precisely.”\n\n“When I hear LLM-related terms, I don’t know what to say.”\n\n“I’m always vague when explaining concepts in AI meetings.”\n\nThis course was created for people just like you.\n\nIt’s a theory course designed to help you understand LLMs as a “structure,” not just a “tool.”\nRather than teaching you how to use ChatGPT or Gemini, it gives you a framework for explaining why they work the way they do.",
    "thumb": "https://cdn.inflearn.com/public/files/courses/340427/cover/ai/1/aec8de86-14ed-4850-8712-f5270916ba0f.png",
    "star": 4.5,
-   "reviews": 49,
-   "students": 253,
+   "reviews": 50,
+   "students": 254,
    "runtimeMin": 91,
    "level": "Beginner",
    "abilities": [
@@ -364,9 +364,9 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345699/cover/01m80em8dcc978cs92hds0c1mx",
    "star": 0,
    "reviews": 0,
-   "students": 38,
+   "students": 39,
    "runtimeMin": 546,
-   "level": "Basic",
+   "level": "Intermediate",
    "abilities": [
     "The connections among core computer vision principles, from image preprocessing to CNNs, transfer learning, YOLO, segmentation, ViT, VLMs, and multimodal RAG.",
     "12 hands-on computer vision exercises, including product classification, object counting, background removal, visual inspection, and document image question answering, plus 19 additional applied exercises.",
@@ -376,8 +376,7 @@
    ],
    "categories": [
     "Computer Vision",
-    "Deep Learning & Machine Learning",
-    "Applied AI Development"
+    "AI Coding"
    ],
    "isNew": true,
    "publishedAt": "2026-11-21T10:30:00.000Z",
@@ -439,8 +438,8 @@
  ],
  "instructor": {
   "rating": 4.5,
-  "reviews": 426,
-  "students": 6002,
+  "reviews": 427,
+  "students": 6009,
   "courseCount": 15
  },
  "youtube": {
@@ -457,6 +456,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "6e2d8efda65f9f33b4c53b5ec477f673593d6d70",
- "updatedAt": "2026-12-03T19:36:35.410Z"
+ "hash": "9af480c0661648eea14d3c1371ff3f1986d3b102",
+ "updatedAt": "2026-12-04T10:19:06.018Z"
 }
