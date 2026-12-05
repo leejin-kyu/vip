@@ -52,7 +52,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331163/cover/74cc657a-a8f9-4a78-8edb-0d5fcd4c4c75/331163.png",
    "star": 4.7,
    "reviews": 18,
-   "students": 724,
+   "students": 725,
    "runtimeMin": 52,
    "level": "Basic",
    "abilities": [
@@ -81,7 +81,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331446/cover/90f3205d-1a4e-487b-ace0-350b844a12f6/banner1.png",
    "star": 4.7,
    "reviews": 22,
-   "students": 432,
+   "students": 433,
    "runtimeMin": 125,
    "level": "Beginner",
    "abilities": [],
@@ -103,7 +103,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331584/cover/1aa0d8ee-cf68-4752-96b3-0638c1a88cfa/230630_ChatGPTwithPython인프런.png",
    "star": 4.5,
    "reviews": 62,
-   "students": 1452,
+   "students": 1453,
    "runtimeMin": 141,
    "level": "Beginner",
    "abilities": [
@@ -131,7 +131,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331791/cover/84473c0d-8c32-4e11-9ae3-191e546b193f/331791.png",
    "star": 4.6,
    "reviews": 41,
-   "students": 1176,
+   "students": 1177,
    "runtimeMin": 137,
    "level": "Beginner",
    "abilities": [
@@ -332,7 +332,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345216/cover/01m611787ps7y9p9rbezxc2m3m",
    "star": 0,
    "reviews": 0,
-   "students": 39,
+   "students": 40,
    "runtimeMin": 1150,
    "level": "Beginner",
    "abilities": [
@@ -435,11 +435,11 @@
  "instructor": {
   "rating": 4.5,
   "reviews": 428,
-  "students": 6010,
+  "students": 6015,
   "courseCount": 15
  },
  "youtube": {
-  "subs": 7,
+  "subs": 8,
   "views": {
    "58YFu8s2I8w": 326517,
    "IyHsxrCK_Zk": 317295,
@@ -452,6 +452,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "e105ae1f46aa04134d9c35048b7ceef4e8f46f84",
- "updatedAt": "2026-12-05T02:30:24.289Z"
+ "hash": "bb0a3f980e43908219bbe667d546b5a2870ce51e",
+ "updatedAt": "2026-12-05T12:10:18.462Z"
 }
