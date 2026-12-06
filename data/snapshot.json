@@ -213,7 +213,7 @@
    "desc": "From the fundamentals of RAG (Retrieval-Augmented Generation) to the latest in multimodal and agent-based RAG!\n\nThis hands-on course is designed to be easy to understand, even for those without a technical background.\n\nFrom paper reviews to practical coding, it’s structured so that even beginners can follow along with ease.",
    "thumb": "https://cdn.inflearn.com/public/files/courses/338377/cover/01k1mx7aapgsf6pc41rzcfqq4p",
    "star": 4.8,
-   "reviews": 46,
+   "reviews": 47,
    "students": 493,
    "runtimeMin": 111,
    "level": "Beginner",
@@ -243,7 +243,7 @@
    "desc": "The era when AI simply answered questions is over.  \nNow is the age of LLM Agents that make decisions and take action on their own.  \nThis beginner-friendly course lets you learn the core principles and structure of agents by implementing them firsthand in just 90 minutes of hands-on practice.  \nWith complex theory kept to a minimum and a code-focused approach, you’ll directly experience how AI makes decisions and uses tools.  \nGo beyond prompt engineering and take your first step toward AI automation with us.",
    "thumb": "https://cdn.inflearn.com/public/files/courses/339421/cover/01k8x5qh9zb70d4441s479hqt3",
    "star": 4.7,
-   "reviews": 19,
+   "reviews": 20,
    "students": 160,
    "runtimeMin": 86,
    "level": "Basic",
@@ -273,7 +273,7 @@
    "desc": "You use ChatGPT, but…\n\nHave you ever found it difficult to explain why it gives the answers it does?\n\n“I know terms like RAG, agents, and fine-tuning, but I can’t explain them precisely.”\n\n“When I hear LLM-related terms, I don’t know what to say.”\n\n“I’m always vague when explaining concepts in AI meetings.”\n\nThis course was created for people just like you.\n\nIt’s a theory course designed to help you understand LLMs as a “structure,” not just a “tool.”\nRather than teaching you how to use ChatGPT or Gemini, it gives you a framework for explaining why they work the way they do.",
    "thumb": "https://cdn.inflearn.com/public/files/courses/340427/cover/ai/1/aec8de86-14ed-4850-8712-f5270916ba0f.png",
    "star": 4.5,
-   "reviews": 50,
+   "reviews": 51,
    "students": 254,
    "runtimeMin": 91,
    "level": "Beginner",
@@ -434,7 +434,7 @@
  ],
  "instructor": {
   "rating": 4.5,
-  "reviews": 428,
+  "reviews": 431,
   "students": 6016,
   "courseCount": 15
  },
@@ -452,6 +452,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "25469c422c2e4c0de08ddad6319ba98a875446e9",
- "updatedAt": "2026-12-05T20:38:40.484Z"
+ "hash": "3b1db2d9cc2a950fbbccd8e74f11827c4763c9ab",
+ "updatedAt": "2026-12-06T02:25:13.485Z"
 }
