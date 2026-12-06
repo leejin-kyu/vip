@@ -131,7 +131,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331791/cover/84473c0d-8c32-4e11-9ae3-191e546b193f/331791.png",
    "star": 4.6,
    "reviews": 41,
-   "students": 1178,
+   "students": 1179,
    "runtimeMin": 137,
    "level": "Beginner",
    "abilities": [
@@ -393,7 +393,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345725/cover/01m837txhxrdnj6yk2qt0v07y9",
    "star": 0,
    "reviews": 0,
-   "students": 24,
+   "students": 26,
    "runtimeMin": 102,
    "level": "Basic",
    "abilities": [
@@ -409,13 +409,9 @@
    "isNew": true,
    "publishedAt": "2026-11-23T06:00:00.000Z",
    "regular": 77000,
-   "pay": 23100,
+   "pay": 77000,
    "isFree": false,
-   "discount": {
-    "rate": 68.51851851851852,
-    "title": "얼리버드 할인",
-    "endUTC": "2026-12-06T14:59:59.001Z"
-   }
+   "discount": null
   }
  },
  "order": [
@@ -435,7 +431,7 @@
  "instructor": {
   "rating": 4.5,
   "reviews": 431,
-  "students": 6018,
+  "students": 6021,
   "courseCount": 15
  },
  "youtube": {
@@ -452,6 +448,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "97991b3226373ea6a5838ffaa82abad5f0879900",
- "updatedAt": "2026-12-06T12:07:16.954Z"
+ "hash": "e33ef2fa2abf5172573a10d5319a4eecd0a0053f",
+ "updatedAt": "2026-12-06T20:40:21.389Z"
 }
