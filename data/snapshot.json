@@ -185,7 +185,7 @@
    "desc": "“Take the first step toward creating your own customized LLM with lightweight LoRA-based fine-tuning!”\n\nThis course is an introductory hands-on course designed so that even those who are new to LLMs can follow along easily.  \nWith complex theory kept to a minimum, it guides you step by step through the entire process: loading a model → applying data → training → comparing results.\n\nIn a short amount of time, you’ll directly experience the workflow of modern lightweight fine-tuning techniques such as LoRA and QLoRA,  \nand gain an intuitive understanding of “how LLM fine-tuning actually works.”\n\nEven without extensive resources, experience the sense of accomplishment that comes from creating an LLM specialized for your own domain!",
    "thumb": "https://cdn.inflearn.com/public/files/courses/338231/cover/01k1nv9m1ebza77ydcptb9yv6f",
    "star": 4.5,
-   "reviews": 76,
+   "reviews": 77,
    "students": 489,
    "runtimeMin": 70,
    "level": "Beginner",
@@ -365,7 +365,7 @@
    "star": 0,
    "reviews": 0,
    "students": 40,
-   "runtimeMin": 546,
+   "runtimeMin": 580,
    "level": "Intermediate",
    "abilities": [
     "The connections among core computer vision principles, from image preprocessing to CNNs, transfer learning, YOLO, segmentation, ViT, VLMs, and multimodal RAG.",
@@ -429,8 +429,8 @@
   331163
  ],
  "instructor": {
-  "rating": 4.5,
-  "reviews": 431,
+  "rating": 4.6,
+  "reviews": 432,
   "students": 6021,
   "courseCount": 15
  },
@@ -448,6 +448,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "e33ef2fa2abf5172573a10d5319a4eecd0a0053f",
- "updatedAt": "2026-12-06T20:40:21.389Z"
+ "hash": "6f63868f521c8aa90f83d419e370997c466e4f07",
+ "updatedAt": "2026-12-07T02:38:38.711Z"
 }
