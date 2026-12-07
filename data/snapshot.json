@@ -214,7 +214,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/338377/cover/01k1mx7aapgsf6pc41rzcfqq4p",
    "star": 4.8,
    "reviews": 47,
-   "students": 493,
+   "students": 494,
    "runtimeMin": 111,
    "level": "Beginner",
    "abilities": [
@@ -303,7 +303,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/343518/cover/01m2s8hkz67w4e67yhz19psrrk",
    "star": 4.7,
    "reviews": 28,
-   "students": 179,
+   "students": 180,
    "runtimeMin": 285,
    "level": "Beginner",
    "abilities": [
@@ -369,7 +369,7 @@
    "level": "Intermediate",
    "abilities": [
     "The connections among core computer vision principles, from image preprocessing to CNNs, transfer learning, YOLO, segmentation, ViT, VLMs, and multimodal RAG.",
-    "12 hands-on computer vision exercises, including product classification, object counting, background removal, visual inspection, and document image question answering, plus 19 additional applied exercises.",
+    "13 hands-on video exercises, including product classification, object counting, background removal, traffic congestion analysis, visual inspection, and document image question answering, plus 19 additional application exercises.",
     "The experience of turning Jupyter Notebook code into a web app (dashboard) using Claude Code vibe coding",
     "Explore → Plan → Implement → Verify → Apply: A Five-Step Vibe Coding Workflow and Prompts for Each Stage",
     "The habit of verifying AI-generated results using benchmark numbers such as accuracy and detection results."
@@ -431,11 +431,11 @@
  "instructor": {
   "rating": 4.6,
   "reviews": 432,
-  "students": 6021,
+  "students": 6023,
   "courseCount": 15
  },
  "youtube": {
-  "subs": 8,
+  "subs": 9,
   "views": {
    "58YFu8s2I8w": 326517,
    "IyHsxrCK_Zk": 317295,
@@ -448,6 +448,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "6f63868f521c8aa90f83d419e370997c466e4f07",
- "updatedAt": "2026-12-07T02:38:38.711Z"
+ "hash": "ca2829be0011c239533b28e3b66990bb3adaf94d",
+ "updatedAt": "2026-12-07T13:43:44.021Z"
 }
