@@ -131,7 +131,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331791/cover/84473c0d-8c32-4e11-9ae3-191e546b193f/331791.png",
    "star": 4.6,
    "reviews": 41,
-   "students": 1179,
+   "students": 1180,
    "runtimeMin": 137,
    "level": "Beginner",
    "abilities": [
@@ -157,7 +157,7 @@
    "desc": "This course teaches the fundamental theory of LLMs and the core technologies of LangChain and RAG. You can easily learn the latest AI technologies used in practice, starting with the basics of LLMs!",
    "thumb": "https://cdn.inflearn.com/public/courses/335515/cover/76d5c67d-e94e-43d4-a3fd-edc0d80f5979/335515.png",
    "star": 4.1,
-   "reviews": 34,
+   "reviews": 35,
    "students": 195,
    "runtimeMin": 290,
    "level": "Basic",
@@ -214,7 +214,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/338377/cover/01k1mx7aapgsf6pc41rzcfqq4p",
    "star": 4.8,
    "reviews": 47,
-   "students": 494,
+   "students": 495,
    "runtimeMin": 111,
    "level": "Beginner",
    "abilities": [
@@ -244,7 +244,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/339421/cover/01k8x5qh9zb70d4441s479hqt3",
    "star": 4.7,
    "reviews": 20,
-   "students": 160,
+   "students": 161,
    "runtimeMin": 86,
    "level": "Basic",
    "abilities": [
@@ -274,7 +274,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/340427/cover/ai/1/aec8de86-14ed-4850-8712-f5270916ba0f.png",
    "star": 4.5,
    "reviews": 51,
-   "students": 254,
+   "students": 255,
    "runtimeMin": 91,
    "level": "Beginner",
    "abilities": [
@@ -430,8 +430,8 @@
  ],
  "instructor": {
   "rating": 4.6,
-  "reviews": 432,
-  "students": 6023,
+  "reviews": 433,
+  "students": 6027,
   "courseCount": 15
  },
  "youtube": {
@@ -448,6 +448,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "ca2829be0011c239533b28e3b66990bb3adaf94d",
- "updatedAt": "2026-12-07T13:43:44.021Z"
+ "hash": "416c00700dd72e1a7687bae3286409d596cfa2f1",
+ "updatedAt": "2026-12-08T03:36:50.094Z"
 }
