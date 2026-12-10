@@ -102,8 +102,8 @@
    "desc": "This course is helpful for those who want to learn how to use ChatGPT while also learning the basics of Python syntax. It is also helpful for those who want to learn and review the fundamentals of Python syntax.",
    "thumb": "https://cdn.inflearn.com/public/courses/331584/cover/1aa0d8ee-cf68-4752-96b3-0638c1a88cfa/230630_ChatGPTwithPython인프런.png",
    "star": 4.5,
-   "reviews": 62,
-   "students": 1453,
+   "reviews": 63,
+   "students": 1455,
    "runtimeMin": 141,
    "level": "Beginner",
    "abilities": [
@@ -131,7 +131,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331791/cover/84473c0d-8c32-4e11-9ae3-191e546b193f/331791.png",
    "star": 4.6,
    "reviews": 41,
-   "students": 1180,
+   "students": 1181,
    "runtimeMin": 137,
    "level": "Beginner",
    "abilities": [
@@ -214,7 +214,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/338377/cover/01k1mx7aapgsf6pc41rzcfqq4p",
    "star": 4.8,
    "reviews": 47,
-   "students": 497,
+   "students": 498,
    "runtimeMin": 111,
    "level": "Beginner",
    "abilities": [
@@ -430,8 +430,8 @@
  ],
  "instructor": {
   "rating": 4.6,
-  "reviews": 435,
-  "students": 6034,
+  "reviews": 436,
+  "students": 6038,
   "courseCount": 15
  },
  "youtube": {
@@ -448,6 +448,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "33e53be28f4d3e7a7b319ea28acc5f2dc4d91a51",
- "updatedAt": "2026-12-09T01:55:05.425Z"
+ "hash": "da66a657dc92579e476b4b0d1f1038db70685016",
+ "updatedAt": "2026-12-10T05:47:22.064Z"
 }
