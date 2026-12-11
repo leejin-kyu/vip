@@ -52,7 +52,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331163/cover/74cc657a-a8f9-4a78-8edb-0d5fcd4c4c75/331163.png",
    "star": 4.7,
    "reviews": 18,
-   "students": 725,
+   "students": 726,
    "runtimeMin": 52,
    "level": "Basic",
    "abilities": [
@@ -303,7 +303,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/343518/cover/01m2s8hkz67w4e67yhz19psrrk",
    "star": 4.7,
    "reviews": 29,
-   "students": 180,
+   "students": 189,
    "runtimeMin": 285,
    "level": "Beginner",
    "abilities": [
@@ -431,11 +431,11 @@
  "instructor": {
   "rating": 4.6,
   "reviews": 436,
-  "students": 6038,
+  "students": 6048,
   "courseCount": 15
  },
  "youtube": {
-  "subs": 10,
+  "subs": 11,
   "views": {
    "58YFu8s2I8w": 326517,
    "IyHsxrCK_Zk": 317295,
@@ -448,6 +448,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "da66a657dc92579e476b4b0d1f1038db70685016",
- "updatedAt": "2026-12-10T05:47:22.064Z"
+ "hash": "4f8a504e176b09f85240dff8b6e8ec77d67fb90c",
+ "updatedAt": "2026-12-11T12:06:43.351Z"
 }
