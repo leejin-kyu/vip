@@ -55,16 +55,9 @@
    "students": 726,
    "runtimeMin": 52,
    "level": "Basic",
-   "abilities": [
-    "Text mining",
-    "Frequency analysis",
-    "Word Cloud Visualization",
-    "App Review Analysis",
-    "Text analysis"
-   ],
+   "abilities": [],
    "categories": [
-    "Data Analysis",
-    "Data Engineering"
+    "Data Analysis"
    ],
    "isNew": false,
    "publishedAt": "2023-07-19T15:00:00.000Z",
@@ -131,7 +124,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331791/cover/84473c0d-8c32-4e11-9ae3-191e546b193f/331791.png",
    "star": 4.6,
    "reviews": 41,
-   "students": 1181,
+   "students": 1182,
    "runtimeMin": 137,
    "level": "Beginner",
    "abilities": [
@@ -186,7 +179,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/338231/cover/01k1nv9m1ebza77ydcptb9yv6f",
    "star": 4.5,
    "reviews": 77,
-   "students": 489,
+   "students": 490,
    "runtimeMin": 70,
    "level": "Beginner",
    "abilities": [
@@ -304,7 +297,7 @@
    "star": 4.7,
    "reviews": 31,
    "students": 190,
-   "runtimeMin": 285,
+   "runtimeMin": 315,
    "level": "Beginner",
    "abilities": [
     "Designing Advanced Data Analysis and Processing Automation Workflows Using Claude",
@@ -332,7 +325,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345216/cover/01m611787ps7y9p9rbezxc2m3m",
    "star": 0,
    "reviews": 0,
-   "students": 40,
+   "students": 41,
    "runtimeMin": 1150,
    "level": "Beginner",
    "abilities": [
@@ -380,8 +373,8 @@
    ],
    "isNew": true,
    "publishedAt": "2026-11-21T10:30:00.000Z",
-   "regular": 99000,
-   "pay": 99000,
+   "regular": 44000,
+   "pay": 44000,
    "isFree": false,
    "discount": null
   },
@@ -408,13 +401,44 @@
    ],
    "isNew": true,
    "publishedAt": "2026-11-23T06:00:00.000Z",
-   "regular": 77000,
-   "pay": 77000,
+   "regular": 33000,
+   "pay": 33000,
+   "isFree": false,
+   "discount": null
+  },
+  "345731": {
+   "id": 345731,
+   "slug": "natural-language-pro",
+   "title": "Natural Language Processing AI with Claude Vibe Coding: Practical Automation for Text and LLM Workflows",
+   "desc": "Let AI handle the reviews, inquiries, and consultation records you read and sort through every day. Learn the principles of natural language processing—from tokens to BERT, GPT, LLMs, LoRA, and DPO—and build a practical text-based AI web app yourself using Claude vibe coding. This is an advanced course and the next step after “Claude Workflow Automation to Get Off Work Earlier.”",
+   "thumb": "https://cdn.inflearn.com/public/files/courses/345731/cover/01m83qe14t36s530pmt5262j8k",
+   "star": 0,
+   "reviews": 0,
+   "students": 1,
+   "runtimeMin": 359,
+   "level": "Intermediate",
+   "abilities": [
+    "The full progression of natural language processing, from tokens and embeddings through RNN, Attention, Transformer, BERT, GPT, and LLMs",
+    "7 text AI programs: customer review classification, keyword reports, date standardization, reply proofreading, and more (video exercises)",
+    "How to fine-tune a small LLM for our work with LoRA and adjust response preferences with DPO",
+    "Exploration → Planning → Implementation → Verification → Application: Claude Vibe Coding in 5 Steps",
+    "The habit of turning notebook code into a work web app (Streamlit) and validating results numerically"
+   ],
+   "categories": [
+    "Natural Language Processing",
+    "AI for Work",
+    "AI Coding"
+   ],
+   "isNew": true,
+   "publishedAt": "2026-12-14T08:00:00.000Z",
+   "regular": 99000,
+   "pay": 99000,
    "isFree": false,
    "discount": null
   }
  },
  "order": [
+  345731,
   345725,
   345699,
   345216,
@@ -425,14 +449,13 @@
   338377,
   335515,
   331791,
-  331584,
-  331163
+  331584
  ],
  "instructor": {
   "rating": 4.6,
   "reviews": 438,
-  "students": 6053,
-  "courseCount": 15
+  "students": 6057,
+  "courseCount": 16
  },
  "youtube": {
   "subs": 12,
@@ -448,6 +471,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "87f0f5868effefab60ddfc567297628b7db15f9b",
- "updatedAt": "2026-12-14T01:59:13.056Z"
+ "hash": "a9ab9e880f2e510853b41350d631e0bcdaf7dd90",
+ "updatedAt": "2026-12-14T17:37:26.830Z"
 }
