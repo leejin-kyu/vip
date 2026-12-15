@@ -96,7 +96,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331584/cover/1aa0d8ee-cf68-4752-96b3-0638c1a88cfa/230630_ChatGPTwithPython인프런.png",
    "star": 4.5,
    "reviews": 63,
-   "students": 1455,
+   "students": 1456,
    "runtimeMin": 141,
    "level": "Beginner",
    "abilities": [
@@ -295,7 +295,7 @@
    "desc": "Claude Work Automation That Gets You Off Work Earlier!\n\nDon’t just ask Claude questions—put it to work on real tasks.\nLearn how to automate repetitive daily tasks such as Excel spreadsheets, documents, meeting minutes, reports, and PPTs, so you can leave work earlier. No coding knowledge is required; this is a practical, project-based course that’s easy to follow and can be applied directly to your own work.",
    "thumb": "https://cdn.inflearn.com/public/files/courses/343518/cover/01m2s8hkz67w4e67yhz19psrrk",
    "star": 4.7,
-   "reviews": 31,
+   "reviews": 34,
    "students": 190,
    "runtimeMin": 315,
    "level": "Beginner",
@@ -414,7 +414,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345731/cover/01m83qe14t36s530pmt5262j8k",
    "star": 0,
    "reviews": 0,
-   "students": 1,
+   "students": 2,
    "runtimeMin": 359,
    "level": "Intermediate",
    "abilities": [
@@ -431,10 +431,14 @@
    ],
    "isNew": true,
    "publishedAt": "2026-12-14T08:00:00.000Z",
-   "regular": 99000,
-   "pay": 99000,
+   "regular": 33000,
+   "pay": 27500,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 12.5,
+    "title": "지식공유자의 깜짝할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   }
  },
  "order": [
@@ -453,8 +457,8 @@
  ],
  "instructor": {
   "rating": 4.6,
-  "reviews": 438,
-  "students": 6057,
+  "reviews": 441,
+  "students": 6059,
   "courseCount": 16
  },
  "youtube": {
@@ -471,6 +475,6 @@
    "HBLrAAlqdcE": 33784
   }
  },
- "hash": "a9ab9e880f2e510853b41350d631e0bcdaf7dd90",
- "updatedAt": "2026-12-14T17:37:26.830Z"
+ "hash": "adb464983ae6244eedc374b64c68b2087bf42f00",
+ "updatedAt": "2026-12-15T14:04:58.525Z"
 }
