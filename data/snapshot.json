@@ -18,9 +18,13 @@
    "isNew": false,
    "publishedAt": "2023-03-01T15:00:00.000Z",
    "regular": 69300,
-   "pay": 69300,
+   "pay": 48510,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 28,
+    "title": "🎄 인프런 사랑주간, 모든 강의 30% 할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   },
   "331019": {
    "id": 331019,
@@ -40,9 +44,13 @@
    "isNew": false,
    "publishedAt": "2023-05-29T15:00:00.000Z",
    "regular": 99000,
-   "pay": 99000,
+   "pay": 69300,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 30,
+    "title": "🎄 인프런 사랑주간, 모든 강의 30% 할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   },
   "331163": {
    "id": 331163,
@@ -167,9 +175,13 @@
    "isNew": false,
    "publishedAt": "2024-11-25T15:00:00.000Z",
    "regular": 88000,
-   "pay": 88000,
+   "pay": 61600,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 29.03225806451613,
+    "title": "🎄 인프런 사랑주간, 모든 강의 30% 할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   },
   "338231": {
    "id": 338231,
@@ -195,9 +207,13 @@
    "isNew": false,
    "publishedAt": "2025-08-03T11:30:00.000Z",
    "regular": 44000,
-   "pay": 44000,
+   "pay": 30800,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 29.03225806451613,
+    "title": "🎄 인프런 사랑주간, 모든 강의 30% 할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   },
   "338377": {
    "id": 338377,
@@ -225,9 +241,13 @@
    "isNew": false,
    "publishedAt": "2025-08-03T10:00:00.000Z",
    "regular": 44000,
-   "pay": 44000,
+   "pay": 30800,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 29.03225806451613,
+    "title": "🎄 인프런 사랑주간, 모든 강의 30% 할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   },
   "339421": {
    "id": 339421,
@@ -255,9 +275,13 @@
    "isNew": false,
    "publishedAt": "2025-10-31T15:00:00.000Z",
    "regular": 44000,
-   "pay": 44000,
+   "pay": 30800,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 29.03225806451613,
+    "title": "🎄 인프런 사랑주간, 모든 강의 30% 할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   },
   "340427": {
    "id": 340427,
@@ -284,9 +308,13 @@
    "isNew": false,
    "publishedAt": "2026-01-16T09:00:00.000Z",
    "regular": 66000,
-   "pay": 66000,
+   "pay": 46200,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 29.78723404255319,
+    "title": "🎄 인프런 사랑주간, 모든 강의 30% 할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   },
   "343518": {
    "id": 343518,
@@ -313,9 +341,13 @@
    "isNew": false,
    "publishedAt": "2026-08-01T09:00:05.000Z",
    "regular": 121000,
-   "pay": 121000,
+   "pay": 84700,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 29.411764705882355,
+    "title": "🎄 인프런 사랑주간, 모든 강의 30% 할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   },
   "345216": {
    "id": 345216,
@@ -325,7 +357,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345216/cover/01m611787ps7y9p9rbezxc2m3m",
    "star": 0,
    "reviews": 0,
-   "students": 41,
+   "students": 42,
    "runtimeMin": 1150,
    "level": "Beginner",
    "abilities": [
@@ -345,9 +377,13 @@
    "isNew": false,
    "publishedAt": "2026-10-30T06:00:06.000Z",
    "regular": 33000,
-   "pay": 33000,
+   "pay": 23100,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 29.166666666666668,
+    "title": "🎄 인프런 사랑주간, 모든 강의 30% 할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   },
   "345699": {
    "id": 345699,
@@ -374,9 +410,13 @@
    "isNew": true,
    "publishedAt": "2026-11-21T10:30:00.000Z",
    "regular": 44000,
-   "pay": 44000,
+   "pay": 30800,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 29.03225806451613,
+    "title": "🎄 인프런 사랑주간, 모든 강의 30% 할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   },
   "345725": {
    "id": 345725,
@@ -402,9 +442,13 @@
    "isNew": true,
    "publishedAt": "2026-11-23T06:00:00.000Z",
    "regular": 33000,
-   "pay": 33000,
+   "pay": 23100,
    "isFree": false,
-   "discount": null
+   "discount": {
+    "rate": 29.166666666666668,
+    "title": "🎄 인프런 사랑주간, 모든 강의 30% 할인",
+    "endUTC": "2026-12-29T14:59:59.000Z"
+   }
   },
   "345731": {
    "id": 345731,
@@ -458,7 +502,7 @@
  "instructor": {
   "rating": 4.6,
   "reviews": 444,
-  "students": 6084,
+  "students": 6085,
   "courseCount": 16
  },
  "youtube": {
@@ -475,6 +519,6 @@
    "HBLrAAlqdcE": 35001
   }
  },
- "hash": "c0b30bc0857ac6d4311c8e8c01153fe37de0128f",
- "updatedAt": "2026-12-20T13:29:45.145Z"
+ "hash": "84d8a72a342bd7cbe629402b1b2888242db97a22",
+ "updatedAt": "2026-12-20T18:33:13.006Z"
 }
