@@ -357,7 +357,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345216/cover/01m611787ps7y9p9rbezxc2m3m",
    "star": 0,
    "reviews": 0,
-   "students": 42,
+   "students": 43,
    "runtimeMin": 1150,
    "level": "Beginner",
    "abilities": [
@@ -502,7 +502,7 @@
  "instructor": {
   "rating": 4.6,
   "reviews": 444,
-  "students": 6085,
+  "students": 6086,
   "courseCount": 16
  },
  "youtube": {
@@ -519,6 +519,6 @@
    "HBLrAAlqdcE": 35001
   }
  },
- "hash": "84d8a72a342bd7cbe629402b1b2888242db97a22",
- "updatedAt": "2026-12-20T18:33:13.006Z"
+ "hash": "9f669b7448142829a7616f967f0f6873c48e8169",
+ "updatedAt": "2026-12-21T02:16:42.814Z"
 }
