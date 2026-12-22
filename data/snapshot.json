@@ -323,7 +323,7 @@
    "desc": "Claude Work Automation That Gets You Off Work Earlier!\n\nDon’t just ask Claude questions—put it to work on real tasks.\nLearn how to automate repetitive daily tasks such as Excel spreadsheets, documents, meeting minutes, reports, and PPTs, so you can leave work earlier. No coding knowledge is required; this is a practical, project-based course that’s easy to follow and can be applied directly to your own work.",
    "thumb": "https://cdn.inflearn.com/public/files/courses/343518/cover/01m2s8hkz67w4e67yhz19psrrk",
    "star": 4.7,
-   "reviews": 37,
+   "reviews": 38,
    "students": 191,
    "runtimeMin": 315,
    "level": "Beginner",
@@ -393,7 +393,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345699/cover/01m80em8dcc978cs92hds0c1mx",
    "star": 0,
    "reviews": 0,
-   "students": 40,
+   "students": 42,
    "runtimeMin": 580,
    "level": "Intermediate",
    "abilities": [
@@ -501,8 +501,8 @@
  ],
  "instructor": {
   "rating": 4.6,
-  "reviews": 445,
-  "students": 6092,
+  "reviews": 446,
+  "students": 6094,
   "courseCount": 16
  },
  "youtube": {
@@ -519,6 +519,6 @@
    "HBLrAAlqdcE": 35001
   }
  },
- "hash": "5336d62d12691172256c7834574149a8b743d1f1",
- "updatedAt": "2026-12-22T01:34:07.121Z"
+ "hash": "658b58a557cc40fa7d88495eda6a6929182bbdb4",
+ "updatedAt": "2026-12-22T09:05:06.991Z"
 }
