@@ -60,7 +60,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331163/cover/74cc657a-a8f9-4a78-8edb-0d5fcd4c4c75/331163.png",
    "star": 4.7,
    "reviews": 18,
-   "students": 727,
+   "students": 728,
    "runtimeMin": 52,
    "level": "Basic",
    "abilities": [],
@@ -104,7 +104,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331584/cover/1aa0d8ee-cf68-4752-96b3-0638c1a88cfa/230630_ChatGPTwithPython인프런.png",
    "star": 4.5,
    "reviews": 63,
-   "students": 1459,
+   "students": 1460,
    "runtimeMin": 141,
    "level": "Beginner",
    "abilities": [
@@ -132,7 +132,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331791/cover/84473c0d-8c32-4e11-9ae3-191e546b193f/331791.png",
    "star": 4.6,
    "reviews": 41,
-   "students": 1188,
+   "students": 1189,
    "runtimeMin": 137,
    "level": "Beginner",
    "abilities": [
@@ -391,8 +391,8 @@
    "title": "Computer Vision AI with Claude Vibe Coding: Practical Image and Video Automation",
    "desc": "Go beyond Excel and document automation—now let AI handle photos and videos, too! This hands-on advanced course will help you understand the core principles of computer vision, build a working vision AI program through vibe coding with Claude Code, and verify for yourself that the results work as intended.",
    "thumb": "https://cdn.inflearn.com/public/files/courses/345699/cover/01m80em8dcc978cs92hds0c1mx",
-   "star": 0,
-   "reviews": 0,
+   "star": 4.3,
+   "reviews": 3,
    "students": 42,
    "runtimeMin": 580,
    "level": "Intermediate",
@@ -501,12 +501,12 @@
  ],
  "instructor": {
   "rating": 4.6,
-  "reviews": 446,
-  "students": 6098,
+  "reviews": 447,
+  "students": 6101,
   "courseCount": 16
  },
  "youtube": {
-  "subs": 15,
+  "subs": 16,
   "views": {
    "58YFu8s2I8w": 341992,
    "IyHsxrCK_Zk": 445015,
@@ -519,6 +519,6 @@
    "HBLrAAlqdcE": 35001
   }
  },
- "hash": "694a48097813634041b30e00dd3c60c6e713d439",
- "updatedAt": "2026-12-23T10:20:05.047Z"
+ "hash": "6949a835d31af754ed111dc6dece6bb17da48497",
+ "updatedAt": "2026-12-23T17:56:42.142Z"
 }
