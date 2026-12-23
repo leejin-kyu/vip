@@ -104,7 +104,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331584/cover/1aa0d8ee-cf68-4752-96b3-0638c1a88cfa/230630_ChatGPTwithPython인프런.png",
    "star": 4.5,
    "reviews": 63,
-   "students": 1458,
+   "students": 1459,
    "runtimeMin": 141,
    "level": "Beginner",
    "abilities": [
@@ -257,7 +257,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/339421/cover/01k8x5qh9zb70d4441s479hqt3",
    "star": 4.7,
    "reviews": 20,
-   "students": 164,
+   "students": 166,
    "runtimeMin": 86,
    "level": "Basic",
    "abilities": [
@@ -357,7 +357,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345216/cover/01m611787ps7y9p9rbezxc2m3m",
    "star": 0,
    "reviews": 0,
-   "students": 43,
+   "students": 42,
    "runtimeMin": 1150,
    "level": "Beginner",
    "abilities": [
@@ -439,7 +439,7 @@
     "AI Agent Development",
     "Applied AI Development"
    ],
-   "isNew": true,
+   "isNew": false,
    "publishedAt": "2026-11-23T06:00:00.000Z",
    "regular": 33000,
    "pay": 23100,
@@ -502,7 +502,7 @@
  "instructor": {
   "rating": 4.6,
   "reviews": 446,
-  "students": 6096,
+  "students": 6098,
   "courseCount": 16
  },
  "youtube": {
@@ -519,6 +519,6 @@
    "HBLrAAlqdcE": 35001
   }
  },
- "hash": "39f7870f6b69d187c3d4e54ca2b5c7d3afc61e98",
- "updatedAt": "2026-12-23T02:31:53.157Z"
+ "hash": "694a48097813634041b30e00dd3c60c6e713d439",
+ "updatedAt": "2026-12-23T10:20:05.047Z"
 }
