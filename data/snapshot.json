@@ -60,7 +60,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331163/cover/74cc657a-a8f9-4a78-8edb-0d5fcd4c4c75/331163.png",
    "star": 4.7,
    "reviews": 18,
-   "students": 728,
+   "students": 729,
    "runtimeMin": 52,
    "level": "Basic",
    "abilities": [],
@@ -502,11 +502,11 @@
  "instructor": {
   "rating": 4.6,
   "reviews": 448,
-  "students": 6105,
+  "students": 6106,
   "courseCount": 16
  },
  "youtube": {
-  "subs": 18,
+  "subs": 19,
   "views": {
    "58YFu8s2I8w": 341992,
    "IyHsxrCK_Zk": 445015,
@@ -519,6 +519,6 @@
    "HBLrAAlqdcE": 35001
   }
  },
- "hash": "4fccd2a6703de402a3da7289a686e63bd530b46e",
- "updatedAt": "2026-12-25T06:20:01.445Z"
+ "hash": "2221d927e75e784ae2e93879ff53afcec89c9e2e",
+ "updatedAt": "2026-12-25T14:51:31.837Z"
 }
