@@ -132,7 +132,7 @@
    "thumb": "https://cdn.inflearn.com/public/courses/331791/cover/84473c0d-8c32-4e11-9ae3-191e546b193f/331791.png",
    "star": 4.6,
    "reviews": 41,
-   "students": 1191,
+   "students": 1190,
    "runtimeMin": 137,
    "level": "Beginner",
    "abilities": [
@@ -458,7 +458,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345731/cover/01m83qe14t36s530pmt5262j8k",
    "star": 0,
    "reviews": 0,
-   "students": 3,
+   "students": 4,
    "runtimeMin": 359,
    "level": "Intermediate",
    "abilities": [
@@ -519,6 +519,6 @@
    "HBLrAAlqdcE": 35001
   }
  },
- "hash": "79781cd2fa43b56fab713890893a2a214e4824df",
- "updatedAt": "2026-12-27T05:56:26.378Z"
+ "hash": "1f812dead3468f1f80acfeca417d9266d565398d",
+ "updatedAt": "2026-12-27T18:55:43.018Z"
 }
