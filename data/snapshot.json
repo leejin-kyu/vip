@@ -131,7 +131,7 @@
    "desc": "This course is for beginners getting started with stock price data analysis.  \nGet started with stock price data analysis using Python!",
    "thumb": "https://cdn.inflearn.com/public/courses/331791/cover/84473c0d-8c32-4e11-9ae3-191e546b193f/331791.png",
    "star": 4.6,
-   "reviews": 41,
+   "reviews": 42,
    "students": 1190,
    "runtimeMin": 137,
    "level": "Beginner",
@@ -291,7 +291,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/340427/cover/ai/1/aec8de86-14ed-4850-8712-f5270916ba0f.png",
    "star": 4.6,
    "reviews": 52,
-   "students": 277,
+   "students": 278,
    "runtimeMin": 91,
    "level": "Beginner",
    "abilities": [
@@ -393,7 +393,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345699/cover/01m80em8dcc978cs92hds0c1mx",
    "star": 4.3,
    "reviews": 3,
-   "students": 42,
+   "students": 43,
    "runtimeMin": 580,
    "level": "Intermediate",
    "abilities": [
@@ -501,8 +501,8 @@
  ],
  "instructor": {
   "rating": 4.6,
-  "reviews": 449,
-  "students": 6109,
+  "reviews": 451,
+  "students": 6111,
   "courseCount": 16
  },
  "youtube": {
@@ -519,6 +519,6 @@
    "HBLrAAlqdcE": 35001
   }
  },
- "hash": "10984eca4651f7e8a591c3406ad84e587f56381c",
- "updatedAt": "2026-12-28T02:54:27.515Z"
+ "hash": "942b8b159e15862bc8172935e8ace59c6e019b3b",
+ "updatedAt": "2026-12-28T11:46:06.207Z"
 }
