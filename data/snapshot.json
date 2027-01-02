@@ -414,7 +414,7 @@
    "thumb": "https://cdn.inflearn.com/public/files/courses/345731/cover/01m83qe14t36s530pmt5262j8k",
    "star": 0,
    "reviews": 0,
-   "students": 6,
+   "students": 7,
    "runtimeMin": 359,
    "level": "Intermediate",
    "abilities": [
@@ -454,11 +454,11 @@
  "instructor": {
   "rating": 4.6,
   "reviews": 452,
-  "students": 6126,
+  "students": 6127,
   "courseCount": 16
  },
  "youtube": {
-  "subs": 19,
+  "subs": 21,
   "views": {
    "58YFu8s2I8w": 341992,
    "IyHsxrCK_Zk": 445015,
@@ -471,6 +471,6 @@
    "HBLrAAlqdcE": 35001
   }
  },
- "hash": "f79e1c6617ed4fc950b279a82b9bd72f34517ace",
- "updatedAt": "2027-01-01T11:19:22.099Z"
+ "hash": "b272feca1e5c7745762b236ea78eb993d6f1d1e3",
+ "updatedAt": "2027-01-02T07:52:06.487Z"
 }
